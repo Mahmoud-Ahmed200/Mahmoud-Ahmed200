@@ -1,4 +1,4 @@
-<h1 align="center">👋 Hey, I'm Mahmoud Ahmed</h1>
+<h1 align="center">Hey, I'm Mahmoud Ahmed</h1>
 
 <p align="center">
   <strong>Full-Stack Developer</strong> | Computer Science Student<br/>
@@ -7,7 +7,7 @@
 
 ---
 
-## 🔥 About Me
+## About Me
 
 - Building backend systems with **Node.js**, **Express**, **NestJS**, and **MongoDB**
 - Developing frontend interfaces using **React**, **Next.js**, **Tailwind CSS**, and **Bootstrap**
@@ -16,7 +16,7 @@
 
 ---
 
-## 🧰 Tech Stack
+## Tech Stack
 
 ### **Languages**
 ![C++](https://img.shields.io/badge/C++-00599C?logo=c%2B%2B&logoColor=white)
@@ -54,7 +54,7 @@
 
 ---
 
-## 📊 GitHub Stats 
+## GitHub Stats 
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mahmoud-Ahmed200&theme=tokyonight" height="200" alt="profile-details"/>
@@ -72,7 +72,7 @@
 
 ---
 
-## 🔗 Connect With Me
+## Connect With Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mahmoud-ahmed-9337a4310/" target="_blank">
